@@ -1,38 +1,92 @@
 <h1 align="center">Hi 👋, I'm Rohan Kumar</h1>
-<h3 align="center">A passionate developer from India</h3>
+<h3 align="center">AI Engineer · Generative AI · Backend & Full-Stack Development</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohankumar19&label=Profile%20views&color=0e75b6&style=flat" alt="rohankumar19" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohankumar19" alt="rohankumar19" /></a> </p>
-
-- 🌱 I’m currently learning **DSA**
-
-- 💬 Ask me about **JavaScript**
-
-- 📫 How to reach me **rohankumar19003@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rohankumar_19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rohankumar_19" height="30" width="40" /></a>
-<a href="https://instagram.com/im_rohan_kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="im_rohan_kumar" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://rohankumar.xyz"><img src="https://img.shields.io/badge/Portfolio-24292e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rohan-kumar-13302b248/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rohankumar19003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohankumar19&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
+## About me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rohankumar19&show_icons=true&locale=en&layout=compact" alt="rohankumar19" /></p>
+I'm a Computer Science Engineering graduate from SRM Institute of Science and Technology (9.0/10 CGPA), working on AI-powered applications, reliable backend systems, and full-stack products.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rohankumar19&show_icons=true&locale=en" alt="rohankumar19" /></p>
+- Currently working on AI-assisted software engineering with **Mercor** (remote contract).
+- Interested in **LLM applications, agentic workflows, RAG, MCP, and scalable backend architecture**.
+- Experienced in API development, database optimization, automated testing, monitoring, and operational automation.
+- Open to remote AI engineering, backend, and software engineering opportunities.
+- Ask me about Python, TypeScript, AI agents, REST APIs, and PostgreSQL.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohankumar19&" alt="rohankumar19" /></p>
+## Engineering highlights
 
+| Achievement | Impact |
+| --- | --- |
+| Database and SQL optimization | Reduced p99 API latency from 480 ms to 210 ms |
+| Microservice monitoring | Built Python health checks across six services; reduced issue detection time to under 10 minutes |
+| Reporting and automation | Reduced manual operational effort by 20% |
+| Requirements collaboration | Reduced scope changes by 30% |
 
+## Selected projects
 
-<img width="400" src="https://github-readme-stats.vercel.app/api?username=Rohankumar19&count_private=true&show_icons=true&theme=react" />  <img width="425" src="https://streak-stats.demolab.com/?user=Rohankumar19&theme=react" />
-<img width="830" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohankumar19&bg_color=21232a&color=a8eeff&line=61dafb&point=f0fcff&area=true&hide_border=false" />
-<a href="https://github.com/Rohankumar19/github-stats">
-<img width="400" src="https://Rohankumar19.github.io/github-stats.github.io/generated/overview.svg#gh-dark-mode-only" />
-<img width="400" src="https://Rohankumar19.github.io/github-stats.github.io/generated/languages.svg#gh-dark-mode-only" /> 
+| Project | What I built | Stack |
+| --- | --- | --- |
+| **Pixovid** | Modular generative media SaaS with authentication, reporting, relational data models, and integration tests | React, Vite, Express, Prisma, PostgreSQL, Docker |
+| **Stock-Agent-Ops** | Agentic stock-analysis pipeline with stateful workflows, tool execution, checkpointing, and automated reporting | Python, LangGraph, FastAPI, Redis, MLflow, Docker |
+| **AI Interviewer** | Modular interview platform with REST APIs, session management, backend validation, and automated testing | TypeScript, Node.js, Prisma, PostgreSQL |
 
- 
+## Technical toolkit
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,cpp" alt="Python, TypeScript, JavaScript, Java, C, C++" />
+</p>
+
+SQL · Python · TypeScript · JavaScript · Java · C/C++
+
+**AI & LLM engineering**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-247B71?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
+
+Generative AI · LLM APIs · Agentic workflows · RAG · Prompt engineering · Tool calling · Structured outputs · Embeddings · Vector search · AI evaluation · Guardrails · MCP
+
+**Backend, frontend & databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,spring,react,vite,postgres,redis,prisma" alt="FastAPI, Flask, Node.js, Express, Spring, React, Vite, PostgreSQL, Redis, Prisma" />
+</p>
+
+REST APIs · Microservices · Authentication · Relational data modeling · Query optimization
+
+**Engineering tools & practices**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux" alt="Docker, Git, GitHub, Linux" />
+</p>
+
+Integration testing · Debugging · Operational monitoring · Root-cause analysis · Workflow automation · Technical documentation
+
+## GitHub activity
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rohankumar19&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohankumar19&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+</p>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com/?user=Rohankumar19&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohankumar19&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
+## Let's connect
+
+[Portfolio](https://rohankumar.xyz) · [LinkedIn](https://www.linkedin.com/in/rohan-kumar-13302b248/) · [Email](mailto:rohankumar19003@gmail.com) · [X / Twitter](https://twitter.com/rohankumar_19) · [Instagram](https://instagram.com/im_rohan_kumar)
+
+<p align="center"><em>Building practical AI systems and reliable software, one project at a time.</em></p>
