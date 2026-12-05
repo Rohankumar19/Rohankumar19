@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm a Computer Science Engineering graduate from SRM Institute of Science and Technology (9.0/10 CGPA), working on AI-powered applications, reliable backend systems, and full-stack products.
+I'm a Computer Science Engineering graduate from SRM Institute of Science and Technology, working on AI-powered applications, reliable backend systems, and full-stack products.
 
 - Currently working on AI-assisted software engineering with **Mercor** (remote contract).
 - Interested in **LLM applications, agentic workflows, RAG, MCP, and scalable backend architecture**.
